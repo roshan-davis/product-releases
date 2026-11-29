@@ -6,6 +6,32 @@
     <description>New versions of Easel.</description>
     <language>en</language>
     <item>
+      <title>Easel 1.2.0</title>
+      <pubDate>Sun, 29 Nov 2026 22:25:46 +0000</pubDate>
+      <sparkle:version>570</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[Liquify and Puppet Warp work on smart objects as Smart Filters, and many fixes found by re-running Photoshop tutorials in Easel. Update every Mac you use Easel on: a document with a Liquify or Puppet Warp Smart Filter doesn't open in Easel 1.1.
+
+### New
+- **Filter > Liquify on a smart object** adds a Liquify Smart Filter. It is saved with the document, and double-clicking it in the Layers panel reopens Liquify with your mesh.
+- **Edit > Puppet Warp on a smart object** adds a Puppet Warp Smart Filter. Double-click it to move the pins again.
+- **Edit > Transform > Again with Copy (⌥⇧⌘T)** repeats the last transform on a copy of the layer, or on a copy of the selected pixels. Hold Option in the Transform menu to see it.
+- **Blend If's Underlying Layer** sliders in Layer Style > Blending Options now work: the layer hides where what's below it is darker or lighter than the sliders, on the canvas and in saved PSD files.
+
+### Improved
+- **Duplicate layers** are named "copy", "copy 2", "copy 3" as in Photoshop, instead of "copy copy".
+- **Select and Mask's Refine Edge Brush** no longer leaves comb-like streaks beside hair, and picks the subject and background colors that fit each pixel best.
+- **Type on a closed path** (a circle) runs all the way round instead of stopping at the path's first point, and clicking inside a circle of type starts new type.
+
+### Fixed
+- **Spot Healing Brush and Healing Brush** with Sample All Layers or Current & Below paint onto an empty layer. Blur, Sharpen and Smudge use Sample All Layers, and Patch and Content-Aware Move blend with what's below.
+- **Bevel & Emboss > Stroke Emboss** shades only the Stroke effect, so Fill 0 type with a Stroke keeps the texture clipped to it.
+- **Group Layers, Ungroup and dragging in the Layers panel** keep clipped layers clipped, as Photoshop does.
+- **Type and shape layers** keep what runs past the canvas edge when you move, rotate or rasterize them.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/easel-v1.2.0/Easel-1.2.0.zip" length="56520415" type="application/octet-stream" sparkle:edSignature="nltDboTlp2RTOGElXqoksAKQm10B3+pwhjVLcFucCkVL3R3vqmZmUcoVHnf+608lwi+ZgnFkiygPAMSfonbMDw=="/>
+    </item>
+    <item>
       <title>Easel 1.1.0</title>
       <pubDate>Sat, 21 Nov 2026 21:42:20 +0000</pubDate>
       <sparkle:version>511</sparkle:version>
