@@ -6,6 +6,34 @@
     <description>New versions of Atelier.</description>
     <language>en</language>
     <item>
+      <title>Atelier 1.7.0</title>
+      <pubDate>Sun, 29 Nov 2026 00:40:45 +0000</pubDate>
+      <sparkle:version>367</sparkle:version>
+      <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[Crop sees the whole corrected photo and suggests framings, Remove gets a spots list you can select from, and Grain and Glow look more natural.
+
+### New
+- **Crop past the frame:** Crop shows the whole corrected photo, including what Lens Corrections and Transform push past the original frame. With Constrain Crop off, the crop can go anywhere on it; with it on, the crop stays on the photo's pixels and slides along its edge.
+- **Suggest Crop:** compare up to three framings that keep your crop's shape and follow your guide overlay, each with a short reason. Click one to use it, or Tab to the list and press ↓ or ↑ to try the next or previous one.
+- **Crop guides and Preview Crop:** new Center Cross and Horizon overlays (drag the Horizon line's handle). Hold ⌥, or press and hold Preview Crop, to see the photo as it will be.
+- **Remove spots list:** spots are listed by type at the top of Remove. Select several and delete them together; + Content-Aware, + Heal and + Clone add new ones, and Visualize shows each type in its own color.
+
+### Improved
+- **One list for Remove, Masking, Light Layers and Suggested Crops:** the same list at the top of each panel, with the same look, eye buttons and keys. After a click on a row, ↓ and ↑ go on from it.
+- **Crop histogram:** while cropping, the histogram counts only what's inside the crop, and it no longer shifts when Crop opens or closes.
+- **Sliders with Crop open:** adjustments in other panels stay as quick as with Crop closed.
+- **Guided Upright:** the selected guide stands out, and you can drag a guide's line to move it.
+- **Grain:** no pixel-grid pattern in any Grain Type, and Cubic and Fine are softer. Photos with Grain look slightly different.
+- **Glow:** Diffusion softens and glows the whole photo, and Bloom starts lower and never clips to white. Presets that use Glow are retuned, so photos with Glow look different.
+
+### Fixed
+- **Constrain Crop:** the photo no longer shakes or zooms while you drag a Transform or Lens Corrections slider; a border shows the crop, and it fits when you let go.
+- **Locked-aspect crop:** dragging a corner no longer shrinks the frame past the pointer.
+- **Crop set elsewhere:** a crop changed outside the Crop tool no longer shows the old crop when Crop opens.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/atelier-v1.7.0/Atelier-1.7.0.zip" length="66346465" type="application/octet-stream" sparkle:edSignature="eHSEa6SfFRuOdMRzKCCNoSrR2J9vZ5ycdLQU7GSD+rfDP7PFyaIspnWpMXABL6vHfqZtXm/BXCe9bEVkVZXcCw=="/>
+    </item>
+    <item>
       <title>Atelier 1.6.0</title>
       <pubDate>Fri, 27 Nov 2026 21:22:23 +0000</pubDate>
       <sparkle:version>345</sparkle:version>
