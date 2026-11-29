@@ -6,6 +6,25 @@
     <description>New versions of Atelier.</description>
     <language>en</language>
     <item>
+      <title>Atelier 1.7.1</title>
+      <pubDate>Sun, 29 Nov 2026 19:41:56 +0000</pubDate>
+      <sparkle:version>370</sparkle:version>
+      <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[Photos no longer flicker or show up without their masks, and Remove spots and Select Object stay on the photo when you use Transform.
+
+### Fixed
+- **Photos with masks:** a photo with a Depth Range or Sky mask no longer shows for a moment without it, when it opens, at 100% or after you return to it.
+- **Before and After:** the Before side never briefly shows the edited photo.
+- **Remove spots with Transform:** Heal, Clone and Content-Aware spots stay on what they cover when you change Transform, Upright or Lens Corrections, before or after you add them, and through undo.
+- **Select Object with Transform:** the object's box stays on the object when you change Transform or Guided Upright, and the selection is no longer found again each time.
+
+### Known issues
+- On a rotated photo, moving a Select Object box can make it grow a little each time.
+- On a photo with Transform, a new Clone spot can take its source from under spots added before this version.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/atelier-v1.7.1/Atelier-1.7.1.zip" length="66602055" type="application/octet-stream" sparkle:edSignature="1Yam+ec+CKDt9DchK6Ei6I6Z4oS6CIrjv5hZd0Ytsfdv2QeoA9Gd7Ina3aSSvymsyKxeSVE4OVdOtOvczvyzDw=="/>
+    </item>
+    <item>
       <title>Atelier 1.7.0</title>
       <pubDate>Sun, 29 Nov 2026 00:40:45 +0000</pubDate>
       <sparkle:version>367</sparkle:version>
