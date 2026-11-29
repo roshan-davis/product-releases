@@ -6,6 +6,23 @@
     <description>New versions of Atelier.</description>
     <language>en</language>
     <item>
+      <title>Atelier 1.7.2</title>
+      <pubDate>Sun, 29 Nov 2026 20:03:57 +0000</pubDate>
+      <sparkle:version>372</sparkle:version>
+      <sparkle:shortVersionString>1.7.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[Fixes the two known issues from 1.7.1: Select Object boxes keep their size on rotated photos, and new Clone spots take their source from the photo as already repaired.
+
+### Fixed
+- **Moving a Select Object box:** on a rotated or transformed photo, a box you move keeps its size instead of growing a little each time.
+- **New spots on Transform photos:** a new Clone or Heal spot takes its source from the photo with your earlier spots already applied, including spots added before 1.7.1.
+
+### Known issues
+- With Lens Blur on, a Content-Aware spot can still show some of the original pixels under it.
+- On a rotated photo, a Content-Aware spot added before 1.7.1 can shift slightly.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/atelier-v1.7.2/Atelier-1.7.2.zip" length="66602477" type="application/octet-stream" sparkle:edSignature="a+5eYxv+NNfUghXKZXtZ/qPX2rFD1VVb+qDymtKOZk2fXQrlKPFl4p4k+Y7cBeY9xB/+W/veMNAxLMiTrsy6Aw=="/>
+    </item>
+    <item>
       <title>Atelier 1.7.1</title>
       <pubDate>Sun, 29 Nov 2026 19:41:56 +0000</pubDate>
       <sparkle:version>370</sparkle:version>
