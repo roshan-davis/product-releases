@@ -6,6 +6,25 @@
     <description>New versions of Atelier.</description>
     <language>en</language>
     <item>
+      <title>Atelier 1.7.3</title>
+      <pubDate>Sun, 29 Nov 2026 23:03:43 +0000</pubDate>
+      <sparkle:version>374</sparkle:version>
+      <sparkle:shortVersionString>1.7.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[Everything you draw for a mask or a light now stays on the same part of the photo when you crop, straighten or use Transform.
+
+### Fixed
+- **Masks through Crop and Transform:** Linear, Radial and Brush masks, Color and Depth Range picks and Select Object boxes stay on what you drew them over when you change the crop angle, Transform, Upright or Lens Corrections. A Select Object box keeps the angle you drew it at and bends with the photo.
+- **Lens Blur and lights:** Lens Blur focus areas and Light Layers lights stay put through the same changes.
+- Masks made in earlier versions look the same as before.
+
+### Known issues
+- Light Leak and Prism can sit in a different place while Crop is open than after you close it, and don't turn with a Transform rotation.
+- With Lens Blur on, a Content-Aware spot can still show some of the original pixels under it.
+- On a rotated photo, a Content-Aware spot added before 1.7.1 can shift slightly.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/atelier-v1.7.3/Atelier-1.7.3.zip" length="66696179" type="application/octet-stream" sparkle:edSignature="Z/qdv06L6VyvhQXoCytBtYUvqpASaUI+G3XPhIUHuiHNuVVU0YiAch62w4QXKIDzir5FO0Lh0DUzi4qsAgTVBg=="/>
+    </item>
+    <item>
       <title>Atelier 1.7.2</title>
       <pubDate>Sun, 29 Nov 2026 20:03:57 +0000</pubDate>
       <sparkle:version>372</sparkle:version>
