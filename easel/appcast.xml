@@ -6,6 +6,36 @@
     <description>New versions of Easel.</description>
     <language>en</language>
     <item>
+      <title>Easel 1.3.0</title>
+      <pubDate>Mon, 30 Nov 2026 15:13:09 +0000</pubDate>
+      <sparkle:version>622</sparkle:version>
+      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[Content-Aware Fill can use an on-device inpainting model, Photoshop files keep shape layers and Smart Filters editable, and many fixes for speed, memory and saving.
+
+### New
+- **Content-Aware Fill with an inpainting model.** Download LaMa (198 MB) in Settings > Image Processing > Fill Models. Edit > Fill's Content-Aware, the Remove tool, Crop's Content-Aware Fill and the Content-Aware Move tool then make new content for the hole that keeps lines and shapes going. It runs on this Mac only, on Macs with 16 GB of memory or more.
+- **Shape layers in Photoshop files** stay editable shapes: their outline, fill and stroke are saved as Photoshop's vector shapes, and a solid-filled shape opens in Easel as a shape layer.
+- **Smart Filters in Photoshop files.** Gaussian Blur, Unsharp Mask, Motion Blur, Add Noise, High Pass and Camera Raw Filter are saved as Photoshop's Smart Filters and open in Easel as editable Smart Filters.
+- **A save to a share that's offline** asks before writing over a version another Mac saved meanwhile: Keep Both, Replace or Decide Later.
+
+### Improved
+- **Quick Selection** keeps to the object you paint on instead of running into the background around it.
+- **Puppet Warp** keeps up with the pointer while you drag a pin, and the mesh settles into its final shape without a jump when you let go.
+- **Opening documents** is quicker: a tab no longer waits for the whole image to be flattened first.
+- **Select > Grow, Similar and Modify**, and **Remove Background**, work in the background with Cancel in the status bar, so Easel no longer freezes on big images.
+- **Memory:** layer styles, style blending, group styles and feathered masks keep their results within a budget for this Mac and let go of them when you close the document.
+- **Escape** or switching tools in the middle of a brush stroke drops the stroke at once.
+
+### Fixed
+- **A save waiting for an offline share** is never lost if Easel quits before the share comes back.
+- **The History Brush** keeps a source to paint from after you undo past it and make a new edit.
+- **Export As with several sizes** refuses suffixes that differ only in capitals, and asks before replacing files that are already there.
+- **The file size estimate** in Export As and JPEG Options stops when you close the dialog.
+- **Camera Raw** no longer keeps a stage of a very large photo that's bigger than its memory budget.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/easel-v1.3.0/Easel-1.3.0.zip" length="56786525" type="application/octet-stream" sparkle:edSignature="JGOFoz8491zljxJFq690JDKjrAtUpsk0yn4KgjqabGpPneQ5V+sHOR/VNyPsdyTdQjObqm+Yc2tc3uUYNqCECQ=="/>
+    </item>
+    <item>
       <title>Easel 1.2.0</title>
       <pubDate>Sun, 29 Nov 2026 22:25:46 +0000</pubDate>
       <sparkle:version>570</sparkle:version>
