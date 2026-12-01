@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Docent</title>
+    <link>https://github.com/roshan-davis/docent</link>
+    <description>New versions of Docent.</description>
+    <language>en</language>
+    <item>
+      <title>Docent 1.0.0</title>
+      <pubDate>Tue, 01 Dec 2026 03:06:21 +0000</pubDate>
+      <sparkle:version>61</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[The first version of Docent you can download: a Mac chat app that connects local and subscription models to Atelier, Easel and any other MCP server.
+
+### New
+- **Models:** Ollama and LM Studio on this Mac, and Claude and Codex through your own Claude Code and Codex sign-ins. No API keys.
+- **MCP servers,** local and remote, switched on per chat. Every tool call shows in the chat, and anything that isn't a read asks first.
+- **Photos and views:** tool results show as cards and carousels, and MCP Apps open as interactive views in the chat.
+- **Docking:** Atelier or Easel lines up beside the chat, on the right.
+- **Your iPhone** can use Docent's models and apps over Tailscale (Settings > Agents > Phone).
+- **Updates:** Docent > Check for Updates… and Settings > Updates. Docent looks once a day, installs updates when you quit, and shows What's New after an update.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/docent-v1.0.0/Docent-1.0.0.zip" length="12068434" type="application/octet-stream" sparkle:edSignature="KH2krppcxJgVgCwXlGXCoWRTL2Msfu2TFYna4j3rB570/KEX3wrfW0LL+XsflYP+gp2QYDe9TBa+9MQMsp1dBg=="/>
+    </item>
+  </channel>
+</rss>
