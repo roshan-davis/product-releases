@@ -6,6 +6,33 @@
     <description>New versions of Atelier.</description>
     <language>en</language>
     <item>
+      <title>Atelier 1.8.0</title>
+      <pubDate>Thu, 03 Dec 2026 19:08:13 +0000</pubDate>
+      <sparkle:version>386</sparkle:version>
+      <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[Switching between Crop, Transform and the focused tools now changes the screen once, with no flicker, and Crop, Masking, Remove and the panels are cleaner.
+
+### New
+- **Crop:** Show Crop and Fit to Photo; the boundary is the image rectangle you see with Show Whole Photo. Original Crop takes you back after trying a suggestion, and you choose how many crops Suggest Crop offers.
+- **Masking:** Color Grading has its own tab. Tabs look like folder tabs, and ⌥-click on a tab resets it.
+- **Remove:** + Heal, + Clone and + Content-Aware, in that order. Pressing one deselects the selected spot, so the brush size is clearly for the next spot. The selected spot's sliders sit in a blue box titled with it.
+- **New panel icons** in Develop, and a mask icon for Masking.
+
+### Improved
+- **Switching tools:** opening or closing Crop, Transform, Masking, Remove, AI or Light Layers, and changing photos with one open, changes the photo area once. No glide, no old or half-ready picture in between, in the main view or the Navigator.
+- **Crop > Rotate and Flip:** the photo turns or flips once, with no intermediate picture.
+- **Return works like Done** in every tool panel with a Done, and each tool's Done stays at the foot of its panel.
+- **Lights** stay on the photo through every crop and Transform change.
+- **AI panel:** it is off and says why while ComfyUI isn't running, and turns on by itself when ComfyUI starts.
+- **Memory:** very large photos (around 120 MP) no longer keep a render stage bigger than Develop's whole memory budget, which helps 8 GB Macs.
+
+### Known issues
+- At 100%, the Navigator's box can appear about a quarter of a second after the next photo.
+- At 100%, the next photo can come up slightly soft and then sharpen.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/atelier-v1.8.0/Atelier-1.8.0.zip" length="67003937" type="application/octet-stream" sparkle:edSignature="KgD0htONZw1joptimsQUunEF/tm6kpdwDtx5vHgdBIyJ4Gn3tXNkbmB2OFu3a1OKiNQh+BzSnLM3GCZdJVvRAQ=="/>
+    </item>
+    <item>
       <title>Atelier 1.7.3</title>
       <pubDate>Sun, 29 Nov 2026 23:03:43 +0000</pubDate>
       <sparkle:version>374</sparkle:version>
