@@ -6,6 +6,24 @@
     <description>New versions of Atelier.</description>
     <language>en</language>
     <item>
+      <title>Atelier 1.8.1</title>
+      <pubDate>Sat, 05 Dec 2026 08:04:58 +0000</pubDate>
+      <sparkle:version>390</sparkle:version>
+      <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[Develop at 100% no longer stalls when you pause in the middle of a drag, and memory is kept within its budget.
+
+### Improved
+- **Develop at 100%:** pausing in a drag with the button still down no longer starts the slow full-size render; it starts when you let go, so the drag stays smooth.
+- **Frame Diagnostics:** counts what reaches the photo during and after a drag: live frames, pictures, full-size renders and any picture of an older edit.
+- **Memory:** Develop and Loupe keep render stages within the memory budget and let go of them when it is reached.
+
+### Fixed
+- **Histogram:** Tab stops on the Histogram panel again.
+- **Depth Range masks** no longer flash at launch.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/atelier-v1.8.1/Atelier-1.8.1.zip" length="67042225" type="application/octet-stream" sparkle:edSignature="CHwNnctNhzCvvm+9pK10cbxH+YUwMOrdYcYdPP5XUfnL/AH+fqmH7FHE9R4yKrSHt8SK+cEqcZ2yBiMtPTRgBQ=="/>
+    </item>
+    <item>
       <title>Atelier 1.8.0</title>
       <pubDate>Thu, 03 Dec 2026 19:08:13 +0000</pubDate>
       <sparkle:version>386</sparkle:version>
