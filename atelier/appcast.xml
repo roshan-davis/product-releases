@@ -6,6 +6,24 @@
     <description>New versions of Atelier.</description>
     <language>en</language>
     <item>
+      <title>Atelier 1.9.0</title>
+      <pubDate>Mon, 07 Dec 2026 08:54:18 +0000</pubDate>
+      <sparkle:version>398</sparkle:version>
+      <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[Importing from a NAS or share that drops no longer hangs: the import pauses, tells you, and carries on by itself when the share is back.
+
+### New
+- **Import keeps going when a share drops:** a small notice (not a dialog) says the share disconnected; the import waits and carries on from where it was as soon as the share is back, even under another name. Retry Now looks for it at once.
+- **Import progress you can come back to:** after Run in Background, click the progress in the status bar, or File > Show Import Progress, to reopen it.
+- **Resume and Retry:** an import that stopped when Atelier quit carries on with Resume; photos that couldn't be read can be tried again with Retry N Photos (also in the File menu).
+
+### Fixed
+- **No more spinning cursor** while choosing or importing from a share that is dropping: drives and shares are checked in the background.
+- **Before/After (Y):** zoom no longer resets, and the two sides no longer drift apart, while you pinch.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/atelier-v1.9.0/Atelier-1.9.0.zip" length="67447669" type="application/octet-stream" sparkle:edSignature="R9roLo8TQDwMbpBWgT6laGAUWZ+2eSDa6acDaGtW5MnK7hSMLnJ6yQwfxQALJOYM1CM3V83/I6HEdDMeSU1FBA=="/>
+    </item>
+    <item>
       <title>Atelier 1.8.3</title>
       <pubDate>Mon, 07 Dec 2026 02:18:47 +0000</pubDate>
       <sparkle:version>395</sparkle:version>
