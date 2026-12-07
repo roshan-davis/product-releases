@@ -6,6 +6,18 @@
     <description>New versions of Atelier.</description>
     <language>en</language>
     <item>
+      <title>Atelier 1.9.1</title>
+      <pubDate>Mon, 07 Dec 2026 17:56:16 +0000</pubDate>
+      <sparkle:version>400</sparkle:version>
+      <sparkle:shortVersionString>1.9.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[Faster live picture when zoomed in.
+
+### Improved
+- **Develop:** with Photo quality while working set to Faster, zoomed-in slider drags and arrow-key nudges use the faster live picture from the first frame. A preset, Reset or typed value still shows sharp at once.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/atelier-v1.9.1/Atelier-1.9.1.zip" length="67447602" type="application/octet-stream" sparkle:edSignature="lnJIz1FKmzxyKCz+Vu9LxbtNBviVjQUuQgkVzRjsEipR/skbpZ6fBA/LqgioOqb6/hJFe9mEY8enjU0uN2r5Bg=="/>
+    </item>
+    <item>
       <title>Atelier 1.9.0</title>
       <pubDate>Mon, 07 Dec 2026 08:54:18 +0000</pubDate>
       <sparkle:version>398</sparkle:version>
