@@ -6,6 +6,19 @@
     <description>New versions of Atelier.</description>
     <language>en</language>
     <item>
+      <title>Atelier 1.8.3</title>
+      <pubDate>Mon, 07 Dec 2026 02:18:47 +0000</pubDate>
+      <sparkle:version>395</sparkle:version>
+      <sparkle:shortVersionString>1.8.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[Show Before is sharp at 100%, and Content-Aware keeps the same fill everywhere.
+
+### Fixed
+- **Show Before (\\):** sharp at 100%, the same Before picture as Before/After (Y).
+- **Remove > Content-Aware:** the fill no longer changes between Fit, 100%, after color edits and in exports. It is worked out once per spot and kept with your previews.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/atelier-v1.8.3/Atelier-1.8.3.zip" length="67122292" type="application/octet-stream" sparkle:edSignature="mplEyi8lWcqeGZWA2UVSy3v6wtobWM8cqftdKS3CtawMKnYee9QPwQdysgOM69TErQ7ifMRUrL0Yy/JPtH4xBg=="/>
+    </item>
+    <item>
       <title>Atelier 1.8.2</title>
       <pubDate>Sun, 06 Dec 2026 23:50:39 +0000</pubDate>
       <sparkle:version>392</sparkle:version>
