@@ -6,6 +6,33 @@
     <description>New versions of Easel.</description>
     <language>en</language>
     <item>
+      <title>Easel 1.4.0</title>
+      <pubDate>Tue, 08 Dec 2026 22:05:24 +0000</pubDate>
+      <sparkle:version>690</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[Photoshop brushes and large documents, editable type on a path from Photoshop files, quicker adjustments and healing, and many fixes to panels and dialogs.
+
+### New
+- **Import Photoshop brushes.** In the Brushes panel's ⋯ menu, Import Brushes… reads `.abr` files: each brush's tip, size, angle, roundness, spacing and its Shape Dynamics, Scattering, Transfer, Noise and Wet Edges. Bristle and erodible brushes are skipped, and Easel tells you which settings it couldn't keep.
+- **Large Document Format (.psb).** Save As and Save a Copy write `.psb` with all its layers, up to 300,000 pixels on a side. A layered `.psb` you open now saves back in place.
+- **Type on a path from Photoshop** opens as type you can edit on its path, instead of pixels.
+- **BMP and Targa options.** BMP saves as Windows or OS/2, at 16, 24 or 32 Bit, with Flip row order. Targa saves at 16, 24 or 32 bits/pixel, with RLE compression.
+
+### Improved
+- **Adjustments apply at once.** Clicking OK in Levels, Curves, Hue/Saturation and the other adjustments on a large image takes a few hundredths of a second instead of two to three seconds.
+- **Spot Healing and the Healing Brush** finish in the background: you can keep working the moment you let go, and your next stroke starts from the healed result.
+- **The Content-Aware Fill workspace** uses the inpainting model when it's installed, for Auto and for Rectangular and Custom sampling.
+- **The Layers panel** always shows at least two rows, even in a small window.
+- **Properties** fits every page in the dock, which is now never narrower than 280 points.
+- **Levels, Curves and Threshold** in Properties show the histogram of the image under the adjustment layer.
+- **Filter previews** show their real zoom in the readout (Render filters, Lens Correction, Adaptive Wide Angle).
+
+### Fixed
+- **Working dialogs** (HDR Toning, Merge to HDR Pro, Inner Glow, Photomerge and others) show controls that aren't built yet dimmed in place, instead of developer notes.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/easel-v1.4.0/Easel-1.4.0.zip" length="56986014" type="application/octet-stream" sparkle:edSignature="sJCGZkIjkD82/riSX+Y3WY/ShWZNVd6Pc3M5p6UBXhaSWw8ciIVccRr0oa/uvYUt/tDGozL3Dt1aF9PA/1u/DQ=="/>
+    </item>
+    <item>
       <title>Easel 1.3.1</title>
       <pubDate>Mon, 07 Dec 2026 00:29:58 +0000</pubDate>
       <sparkle:version>635</sparkle:version>
