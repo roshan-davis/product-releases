@@ -6,6 +6,24 @@
     <description>New versions of Atelier.</description>
     <language>en</language>
     <item>
+      <title>Atelier 1.10.0</title>
+      <pubDate>Fri, 11 Dec 2026 03:02:22 +0000</pubDate>
+      <sparkle:version>412</sparkle:version>
+      <sparkle:shortVersionString>1.10.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[Lens Blur draws real bokeh: the photo's lights become balls shaped like a lens's, the bokeh changes across the frame as real lenses draw it, and soft balls already in the photo grow with the blur.
+
+### New
+- **Lens Blur, bokeh balls:** small lights in the photo become bokeh balls, as a wide-open lens draws them, instead of thinning into the blur. Blade Count, Roundness, Edge and Fringe set the lens; Boost sets how bright the lights were beyond white.
+- **Lens Blur, lens character:** a Cat Eye like a real lens (round in the middle, lemon-shaped toward the corners), and new Swirl, Coma, Corner Fringe and Onion Rings sliders under Bokeh.
+- **Lens Blur > Lights:** soft balls of light already in the photo grow with the blur. With Add Lights, click a ball or drag a box over a row; or click Find Lights to look over the whole photo. Depth and Brightness set the selected lights; ⌥-click, Delete or Clear removes them.
+
+### Known issues
+- **Find Lights** can miss some lights in dense chandeliers or ring a few wrong spots. Add or remove those with a click or a box.
+- **Depth** has no effect on very small lights (under about 1% of the photo across). Brightness still does.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/atelier-v1.10.0/Atelier-1.10.0.zip" length="68776120" type="application/octet-stream" sparkle:edSignature="QWLvcv2gb6GDLz1SYaHCz0vBGWSxf1Eb6t6gJ6uTUSqHSAmr0coN1EgfEZMGekoe0yYLJTMI2LQnh5KZZmSDCg=="/>
+    </item>
+    <item>
       <title>Atelier 1.9.2</title>
       <pubDate>Wed, 09 Dec 2026 03:22:47 +0000</pubDate>
       <sparkle:version>407</sparkle:version>
