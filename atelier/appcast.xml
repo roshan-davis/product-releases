@@ -6,6 +6,19 @@
     <description>New versions of Atelier.</description>
     <language>en</language>
     <item>
+      <title>Atelier 1.10.1</title>
+      <pubDate>Sat, 12 Dec 2026 18:01:47 +0000</pubDate>
+      <sparkle:version>415</sparkle:version>
+      <sparkle:shortVersionString>1.10.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[Two Lens Blur fixes.
+
+### Fixed
+- **Lens Blur at Fit:** opened while zoomed in (Fill or 100%), Lens Blur now shows its blur once you go back to Fit. Before, Fit could keep the unblurred picture until you pressed Before.
+- **Lens Blur > Lights with Compare:** while Add Lights or Find Lights is on, the photo you're editing stays on screen even with Compare selected. Y puts the rings away and goes back to the comparison.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/atelier-v1.10.1/Atelier-1.10.1.zip" length="68848011" type="application/octet-stream" sparkle:edSignature="cOdRrHAmUXcgvXSYX1yTF5gZB9vTVcGDMRnhgOlCYPNRKyAzLdV/ZGwjhhG1vV/1oJS8MqgLb00eLdQ5H2vsAg=="/>
+    </item>
+    <item>
       <title>Atelier 1.10.0</title>
       <pubDate>Fri, 11 Dec 2026 03:02:22 +0000</pubDate>
       <sparkle:version>412</sparkle:version>
