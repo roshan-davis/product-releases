@@ -6,6 +6,19 @@
     <description>New versions of Atelier.</description>
     <language>en</language>
     <item>
+      <title>Atelier 1.10.2</title>
+      <pubDate>Mon, 14 Dec 2026 06:02:24 +0000</pubDate>
+      <sparkle:version>418</sparkle:version>
+      <sparkle:shortVersionString>1.10.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[Crop opens on the aspect your crop has, and menu names say more plainly what they do.
+
+### Improved
+- **Crop > Aspect:** an uncropped photo opens on Original with the lock closed, so dragging a corner keeps the photo's own shape. A crop that matches a ratio in the list shows that ratio and keeps it; any other crop shows Free.
+- **Clearer names:** Build Offline Previews, Remove Offline Previews, Crop Guides, Copy Edits, Paste Edits, Reset All Edits and Edit Single Photo in HDR. Transform's correction group is now called Perspective. Help, tips and What's New read on their own.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/atelier-v1.10.2/Atelier-1.10.2.zip" length="68846800" type="application/octet-stream" sparkle:edSignature="tVgp3jJDz34iINZ4iD8VHLmVaEI1JdpKyEtHLzukTRxK3kUbyWUL2QaijfKGUe2fymYwXXUxhQTbuvyzcq5PBw=="/>
+    </item>
+    <item>
       <title>Atelier 1.10.1</title>
       <pubDate>Sat, 12 Dec 2026 18:01:47 +0000</pubDate>
       <sparkle:version>415</sparkle:version>
