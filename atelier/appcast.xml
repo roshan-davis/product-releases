@@ -6,6 +6,26 @@
     <description>New versions of Atelier.</description>
     <language>en</language>
     <item>
+      <title>Atelier 1.11.0</title>
+      <pubDate>Mon, 21 Dec 2026 04:57:46 +0000</pubDate>
+      <sparkle:version>424</sparkle:version>
+      <sparkle:shortVersionString>1.11.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[Looks: apply your own .cube LUTs or pick from built-in film, cinematic, black and white and dramatic looks, and browse them all as thumbnails of your photo. Masks can now be tinted with a color.
+
+### New
+- **Develop > LUT:** a new panel after Color Grading. Pick a look from the Look menu, set how strong it is with Amount, or import your own .cube files (one at a time or a whole folder, kept in groups). A look travels with presets and Copy Edits / Paste Edits.
+- **Built-in looks:** Film (Explorer, Chrome 64, Portrait 400, Vivid 50, Documentary and more), Cinematic (Tungsten 800, Cinema Print, Teal & Orange and more), Black & White (Silver Gelatin, Selenium), Dramatic (Blockbuster, Moody, Desert Heat, Neon Night, Noir) and Vintage & Matte.
+- **Browse Looks:** opens over the right panel with a thumbnail of your photo in every look. Hover a look to preview it on the photo, click to apply, star your favorites. The last few looks you used show under Recent.
+- **Masking > Color:** a swatch per mask tints the masked area, as Lightroom's mask Color does.
+- **Filmstrip:** setting a rating, flag or color label (number keys, P, X, U, 6–9) shows the mark large on the photo's thumbnail, then it shrinks onto its badge, so you can see the key landed. With Reduce Motion on, it fades in place instead.
+
+### Improved
+- **Masking > Show Overlay:** the overlay's color and opacity are picked with a swatch.
+- **Missing LUTs:** if an imported LUT file is moved, the rest of the edit still shows and the panel says which look is missing; Locate… finds it again. Imported LUTs are copied into the catalog, so they work on another Mac too.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/atelier-v1.11.0/Atelier-1.11.0.zip" length="73287846" type="application/octet-stream" sparkle:edSignature="3BrxVaGRx2QuhEdTnar5ylG7uzG7Lf8vBXHzn8Z8sn48vG+latnF+tyDV+SNMpqIN1RYlztrSunzJvtbyQnxCA=="/>
+    </item>
+    <item>
       <title>Atelier 1.10.2</title>
       <pubDate>Mon, 14 Dec 2026 06:02:24 +0000</pubDate>
       <sparkle:version>418</sparkle:version>
