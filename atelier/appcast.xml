@@ -6,6 +6,18 @@
     <description>New versions of Atelier.</description>
     <language>en</language>
     <item>
+      <title>Atelier 1.12.1</title>
+      <pubDate>Tue, 22 Dec 2026 07:20:41 +0000</pubDate>
+      <sparkle:version>428</sparkle:version>
+      <sparkle:shortVersionString>1.12.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[Black-and-white looks stay black and white.
+
+### Fixed
+- **Develop > LUT, black-and-white looks:** a black-and-white look, built in or imported (Silver Gelatin, Selenium, Noir, Kodak Tri-X and others), no longer lets colors from very bright or saturated parts of the photo show through. Toned looks keep their own tone. Previews are rebuilt once.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/atelier-v1.12.1/Atelier-1.12.1.zip" length="73376503" type="application/octet-stream" sparkle:edSignature="bc4vB7wMwbD0bNzcgMnyvGd7F7hcWA+Xr+ywVBkHVvxOjjDhVIiBKGJGPJLk9R42t2Kkwoc86qdgnSaBtFrIBA=="/>
+    </item>
+    <item>
       <title>Atelier 1.12.0</title>
       <pubDate>Tue, 22 Dec 2026 05:31:01 +0000</pubDate>
       <sparkle:version>426</sparkle:version>
