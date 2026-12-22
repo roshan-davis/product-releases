@@ -6,6 +6,24 @@
     <description>New versions of Atelier.</description>
     <language>en</language>
     <item>
+      <title>Atelier 1.12.0</title>
+      <pubDate>Tue, 22 Dec 2026 05:31:01 +0000</pubDate>
+      <sparkle:version>426</sparkle:version>
+      <sparkle:shortVersionString>1.12.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[Looks now live in the LUT panel itself, as a list or a grid, and imported packs keep their subfolders as categories.
+
+### New
+- **Develop > LUT, List | Grid:** the looks sit in the panel, with List (names) and Grid (a picture of your photo in each look) tabs and Import… beside them. They replace the Look menu and the Browse Looks overlay. Rest on a look to preview it in the Navigator, click to apply.
+- **Imported subgroups:** importing a folder keeps its subfolders as subgroups (My LUTs › Kodak). Move to Group, Rename Subgroup… and Remove Subgroup are on the right-click menus. Importing a pack again sorts looks you imported before into its subfolders.
+- **Several looks at once:** ⌘-click or ⇧-click imported looks, then right-click for Remove N Looks or Move N Looks to Group.
+
+### Improved
+- **Grouped menus:** group names in the Develop preset menus and the Filmstrip's source and Filters menus read as bold titles, with their items indented.
+- **Looks:** the applied look has a ✓ instead of a blue border, and scrolling the looks no longer starts previews under a still pointer.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/atelier-v1.12.0/Atelier-1.12.0.zip" length="73371945" type="application/octet-stream" sparkle:edSignature="WYh4KKAu8Fr59DldVxRcFCX4N95huSSj3HPPuZlSc6zwiKuVEaAxkkj5ZDkUJSYpg/jpgEzbLv17Fri6eYlBDg=="/>
+    </item>
+    <item>
       <title>Atelier 1.11.0</title>
       <pubDate>Mon, 21 Dec 2026 04:57:46 +0000</pubDate>
       <sparkle:version>424</sparkle:version>
