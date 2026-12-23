@@ -6,6 +6,18 @@
     <description>New versions of Easel.</description>
     <language>en</language>
     <item>
+      <title>Easel 1.4.1</title>
+      <pubDate>Wed, 23 Dec 2026 19:57:28 +0000</pubDate>
+      <sparkle:version>698</sparkle:version>
+      <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[A new app icon.
+
+### Improved
+- **New app icon.** A letter E whose middle arm is a picture, on a teal-to-indigo tile, drawn as a family with Atelier's new icon. It now has every size macOS asks for, so it stays sharp in Finder's list view and sidebar too.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/easel-v1.4.1/Easel-1.4.1.zip" length="56658493" type="application/octet-stream" sparkle:edSignature="m9PeSdjdkqXu8/LZIlG8oReMWddPmy1726kwfZ5kRGQcRFlNQ+g0tjKNjMoOlpP6S7xjlUvLL3+Ck8AeVIc0Cw=="/>
+    </item>
+    <item>
       <title>Easel 1.4.0</title>
       <pubDate>Tue, 08 Dec 2026 22:05:24 +0000</pubDate>
       <sparkle:version>690</sparkle:version>
