@@ -6,6 +6,18 @@
     <description>New versions of Atelier.</description>
     <language>en</language>
     <item>
+      <title>Atelier 1.13.1</title>
+      <pubDate>Wed, 23 Dec 2026 05:19:37 +0000</pubDate>
+      <sparkle:version>436</sparkle:version>
+      <sparkle:shortVersionString>1.13.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[A new app icon.
+
+### Improved
+- **App icon:** a new icon, an aperture inside a letter A on a warm orange-to-purple tile, in the Dock, in Finder and in the app's own sheets.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/atelier-v1.13.1/Atelier-1.13.1.zip" length="74751411" type="application/octet-stream" sparkle:edSignature="8VusYXySxIhSNPmb+FBJlT5N7sB8V141DyQ5s1s4Tc+aBMWLAgTtyI9pmrRHaX1COq1Nhalohrm+xHA2FCXTDQ=="/>
+    </item>
+    <item>
       <title>Atelier 1.13.0</title>
       <pubDate>Wed, 23 Dec 2026 02:39:26 +0000</pubDate>
       <sparkle:version>434</sparkle:version>
