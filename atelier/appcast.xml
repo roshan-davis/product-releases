@@ -6,6 +6,23 @@
     <description>New versions of Atelier.</description>
     <language>en</language>
     <item>
+      <title>Atelier 1.13.0</title>
+      <pubDate>Wed, 23 Dec 2026 02:39:26 +0000</pubDate>
+      <sparkle:version>434</sparkle:version>
+      <sparkle:shortVersionString>1.13.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[Create your own looks, and see at a glance which look a photo uses.
+
+### New
+- **Develop > LUT, Create Look…:** make a reusable look from this photo's edit, from a photo you like, or from an edit made in another app. Pick one of three cards, check the before and after, set the Strength, and save. A saved look sits in the LUT panel with the others and can be applied to many selected photos at once, with an optional white balance step so it fits each photo.
+- **Help > LUT:** how LUTs work in Atelier, with diagrams and real-look pictures.
+
+### Improved
+- **Develop > LUT, the applied look stands out:** in List, its row has a bright bar, a band, a ✓ and a bold name; in Grid, its thumbnail has a white frame and a white ✓. Looks picked with ⌘-click are shaded.
+- **Develop > LUT, scrolls to the applied look:** when you open the panel, change photos, undo or switch List and Grid, the looks list scrolls to the applied look if it's out of view.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/atelier-v1.13.0/Atelier-1.13.0.zip" length="75732156" type="application/octet-stream" sparkle:edSignature="noaOEcLpVzCf/ANX9+FMmr5t3POQ/lxaU8Sdn2tP9ozXTeXYubmz9fmjV7tTcllhvEXLKi68Wrh9KrNEEKi6BA=="/>
+    </item>
+    <item>
       <title>Atelier 1.12.1</title>
       <pubDate>Tue, 22 Dec 2026 07:20:41 +0000</pubDate>
       <sparkle:version>428</sparkle:version>
