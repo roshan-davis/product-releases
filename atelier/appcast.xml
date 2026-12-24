@@ -6,6 +6,20 @@
     <description>New versions of Atelier.</description>
     <language>en</language>
     <item>
+      <title>Atelier 1.13.2</title>
+      <pubDate>Thu, 24 Dec 2026 07:04:30 +0000</pubDate>
+      <sparkle:version>438</sparkle:version>
+      <sparkle:shortVersionString>1.13.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[Switching between Develop and Loupe no longer flashes.
+
+### Fixed
+- **Develop and Loupe:** switching between them (D and E) no longer shows a blank, small or soft picture for a moment, for whole, cropped and portrait photos.
+- **Crop, then Loupe:** pressing E right after a crop shows the crop at once, never the old framing.
+- **Loupe:** a photo you reject right after coming from Develop dims at once.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/atelier-v1.13.2/Atelier-1.13.2.zip" length="74770795" type="application/octet-stream" sparkle:edSignature="7kxD1Uib/qIgV8aipFf2c5Y/gOTHd5Su5HisH9/wZT6aFzDEJ1BVXj8QYP/wNW5QKgPGoAhotpePlh15/K5YCg=="/>
+    </item>
+    <item>
       <title>Atelier 1.13.1</title>
       <pubDate>Wed, 23 Dec 2026 05:19:37 +0000</pubDate>
       <sparkle:version>436</sparkle:version>
