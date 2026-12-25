@@ -6,6 +6,23 @@
     <description>New versions of Atelier.</description>
     <language>en</language>
     <item>
+      <title>Atelier 1.13.3</title>
+      <pubDate>Fri, 25 Dec 2026 02:29:22 +0000</pubDate>
+      <sparkle:version>445</sparkle:version>
+      <sparkle:shortVersionString>1.13.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[Panel headers show they fold, cropped photos are sharp at Fit, and the LUT panel stays where you leave it.
+
+### Improved
+- **Panel headers:** every section header has an arrow before its icon, pointing right when closed and down when open, in Develop, Library, HDR, Import and Settings. While Solo Mode is on (right-click a header), the arrows are dotted.
+- **Develop > Basic, Vibrance and Saturation:** the slider tracks run from gray on the left to color on the right, so you can see that moving right adds color. The same in Masking and HDR.
+- **Develop > LUT:** the look on the photo shows in its own Selected group at the top. The list no longer scrolls by itself, and the Recent group is gone.
+
+### Fixed
+- **Develop:** a tightly cropped photo is sharp at Fit when it opens and after each edit. With Settings › Develop › Photo quality set to Always sharp, it stays sharp during drags too, including Lens Corrections and Transform.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/atelier-v1.13.3/Atelier-1.13.3.zip" length="74776304" type="application/octet-stream" sparkle:edSignature="JTCMe1L3sFjHJnZtzIXGOgQ39K0+BGnhwF+3K1LLiUCGrJiiC7hnu834ok9pCh28m8eD2ucaV2oLeczCYb3xCQ=="/>
+    </item>
+    <item>
       <title>Atelier 1.13.2</title>
       <pubDate>Thu, 24 Dec 2026 07:04:30 +0000</pubDate>
       <sparkle:version>438</sparkle:version>
