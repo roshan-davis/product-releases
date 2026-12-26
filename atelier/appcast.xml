@@ -6,6 +6,21 @@
     <description>New versions of Atelier.</description>
     <language>en</language>
     <item>
+      <title>Atelier 1.14.0</title>
+      <pubDate>Sat, 26 Dec 2026 16:01:29 +0000</pubDate>
+      <sparkle:version>452</sparkle:version>
+      <sparkle:shortVersionString>1.14.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[Seven Wedding looks in the LUT panel, and Transform drags are smooth again when zoomed in.
+
+### New
+- **Develop > LUT:** a new Wedding group with Light & Airy, Fine Art Film, Golden Hour, Timeless, Moody Romance, Cinematic and Classic Black & White. They keep skin tones and reds true and whites clean, and look the same as in Atelier for iPhone and iPad. If you imported the Wedding Looks pack before, your imported copies stay as they are; remove that group whenever you like.
+
+### Fixed
+- **Develop > Transform:** dragging a Transform slider on a zoomed-in, heavily edited photo is smooth again with Photo quality set to Adaptive or Faster; the photo sharpens when you let go. Always sharp stays sharp during the drag.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/atelier-v1.14.0/Atelier-1.14.0.zip" length="76067493" type="application/octet-stream" sparkle:edSignature="C5utnWzvt2FkB/JMElhNXmpnyN2d5KhG0U9ckQ3Pxn/tWm0GzpbW3yU98REftc71IXCjCjeofD6LEPHOezQ/Bg=="/>
+    </item>
+    <item>
       <title>Atelier 1.13.3</title>
       <pubDate>Fri, 25 Dec 2026 02:29:22 +0000</pubDate>
       <sparkle:version>445</sparkle:version>
