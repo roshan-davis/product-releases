@@ -6,6 +6,23 @@
     <description>New versions of Atelier.</description>
     <language>en</language>
     <item>
+      <title>Atelier 1.15.0</title>
+      <pubDate>Mon, 28 Dec 2026 04:40:43 +0000</pubDate>
+      <sparkle:version>457</sparkle:version>
+      <sparkle:shortVersionString>1.15.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[People parts as icons, a shorter People list in Lens Blur, and Visualize Depth you can see the photo through.
+
+### Improved
+- **Masking and Lens Blur > Select People:** the parts are round icons with their names under them, in even rows: Person, Face, Skin, Body, Hair and Clothes, then the face features. Click one to turn it on or off; hover for its full name.
+- **Lens Blur > Refine > Select People:** lists only Entire Person, Entire Face, Hair and Clothes. A part you already chose on an older edit stays listed. Masking still has every part.
+- **Lens Blur > Visualize Depth:** the depth colors are drawn see-through over the photo, so you can tell what is near and far. The Focal Range strip uses the same colors.
+
+### Fixed
+- **Lens Blur > Refine:** Subtract and Intersect with Select People no longer start with Face Skin and Body Skin turned on.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/atelier-v1.15.0/Atelier-1.15.0.zip" length="75823439" type="application/octet-stream" sparkle:edSignature="8Qp6jC9GcOl0eIjdQubsNBjpTECsyYFjZTMWf/BNWOApiznd/IoIFsTH6+aponigfG6WyXaXFJJHFlnpoZvPAw=="/>
+    </item>
+    <item>
       <title>Atelier 1.14.1</title>
       <pubDate>Sat, 26 Dec 2026 20:18:39 +0000</pubDate>
       <sparkle:version>454</sparkle:version>
