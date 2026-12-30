@@ -6,6 +6,33 @@
     <description>New versions of Atelier.</description>
     <language>en</language>
     <item>
+      <title>Atelier 1.16.0</title>
+      <pubDate>Wed, 30 Dec 2026 06:34:07 +0000</pubDate>
+      <sparkle:version>468</sparkle:version>
+      <sparkle:shortVersionString>1.16.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[More than one catalog, Refine Edge for hair in Lens Blur, and presets made from LUTs.
+
+### New
+- **File > New Catalog, Open Catalog and Open Recent:** keep work apart, such as personal and business photos, in separate catalogs, each with its own folder for imported photos. One is open at a time, and switching happens in the same window. If one catalog is enough, nothing changes.
+- **Move to Another Catalog:** right-click an import or collection in the sidebar to move its photos and edits to another catalog. It shows once you have more than one.
+- **File > Merge Another Catalog:** bring another catalog's photos, edits, imports and collections into the open one. A photo in both stays one photo, and you choose whether to keep both edits. The other catalog isn't changed.
+- **Lens Blur > Refine Edge:** click where hair meets the background, and the depth map and the blur follow the strands there.
+- **Presets:** many color looks now get their color from a built-in LUT and show the LUT cube. There are new Dramatic and Wedding packs. Photos you already edited with a preset keep their look.
+
+### Improved
+- **Lens Blur:** edits, Save and Export are faster on photos with several masks.
+- **HDR:** resting the pointer on a preset no longer changes the big photo; click it to apply.
+
+### Fixed
+- **File menu:** it is back in the menu bar.
+- **HDR:** picking a preset changes the photo, not only the sliders.
+- **Light Layers:** the Add Light picker no longer crashes Atelier, and Add Light works from the right rail's panel.
+- **Zoomed in:** Masking's Show Overlay and Lens Blur's After no longer leave the photo soft.
+- **Masking > Brush:** a stroke stays visible when you let go.]]></description>
+      <enclosure url="https://github.com/roshan-davis/product-releases/releases/download/atelier-v1.16.0/Atelier-1.16.0.zip" length="76907880" type="application/octet-stream" sparkle:edSignature="ugKbKJCQJLdFqLiiWMREF1Gn7uqw9HSrba3OJMgb7Cx9eVkaPNqqs3ED6ZJf+/TVx/x7Gm+TQx7Zrb+DgacrDQ=="/>
+    </item>
+    <item>
       <title>Atelier 1.15.0</title>
       <pubDate>Mon, 28 Dec 2026 04:40:43 +0000</pubDate>
       <sparkle:version>457</sparkle:version>
